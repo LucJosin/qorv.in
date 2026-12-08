@@ -27,6 +27,7 @@ A self-hosted URL shortener and API for individuals and small teams. \
 * **Shorten URLs:** Easily create short, memorable aliases for your long URLs.
 * **Collections:** Organize your shortened links into collections for better management.
 * **Custom Domains:** Serve short links from multiple custom domains.
+* **Workspaces:** Give each domain its own workspace and invite members as admins, members or viewers.
 * **Track Performance:** View analytics on click-through rates and usage trends.
 * **Tokens for URLs:** Protect access to URLs with tokens.
 * **Auth:** User login via session auth. Supports Google (OIDC) and GitHub (OAuth) login.
@@ -35,7 +36,7 @@ A self-hosted URL shortener and API for individuals and small teams. \
 **Technology Stack:**
 
 * Programming Language: Go
-* Database: MySQL or MariaDB
+* Database: MariaDB
 
 ## License
 
