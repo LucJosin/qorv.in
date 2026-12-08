@@ -9,7 +9,7 @@
 
 <div align="center">
 
- # qorv.in - Personal URL Shortener
+ # qorv.in - URL Shortener
 A self-hosted URL shortener and API for individuals and small teams. \
 `qorv.in` supports multiple custom domains, analytics, token management, and organized link collections with lightweight user management.
 
